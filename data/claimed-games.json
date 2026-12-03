@@ -58,7 +58,7 @@
       "id": "gp_3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-03T00:12:03.847Z",
+      "claimedAt": "2026-12-03T16:23:55.708Z",
       "status": "failed",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -508,7 +508,7 @@
       "id": "gp_3825",
       "title": "MAFIA HOTEL (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-11-02T09:13:03.940Z",
+      "claimedAt": "2026-12-03T16:23:55.707Z",
       "status": "manual_required",
       "originalPrice": "$1.99",
       "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway"
@@ -715,7 +715,7 @@
       "id": "gp_3857",
       "title": "Bread and Fred (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-03T00:12:03.845Z",
+      "claimedAt": "2026-12-03T16:23:55.707Z",
       "status": "manual_required",
       "originalPrice": "$14.99",
       "url": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway"
@@ -728,7 +728,16 @@
       "status": "failed",
       "originalPrice": "$6.99",
       "url": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway"
+    },
+    {
+      "id": "epic_72bd05148adb4e2cacb8b2efaa4c0297",
+      "title": "Strange Antiquities",
+      "platform": "epic",
+      "claimedAt": "2026-12-03T16:23:55.696Z",
+      "status": "manual_required",
+      "originalPrice": "$17.99",
+      "url": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857"
     }
   ],
-  "lastCheckTime": "2026-12-03T00:12:03.847Z"
+  "lastCheckTime": "2026-12-03T16:23:55.708Z"
 }
