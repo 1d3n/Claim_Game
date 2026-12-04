@@ -58,7 +58,7 @@
       "id": "gp_3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-03T16:23:55.708Z",
+      "claimedAt": "2026-12-04T03:00:54.264Z",
       "status": "failed",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -508,7 +508,7 @@
       "id": "gp_3825",
       "title": "MAFIA HOTEL (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-03T16:23:55.707Z",
+      "claimedAt": "2026-12-04T03:00:54.264Z",
       "status": "manual_required",
       "originalPrice": "$1.99",
       "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway"
@@ -733,11 +733,20 @@
       "id": "epic_72bd05148adb4e2cacb8b2efaa4c0297",
       "title": "Strange Antiquities",
       "platform": "epic",
-      "claimedAt": "2026-12-03T16:23:55.696Z",
+      "claimedAt": "2026-12-04T03:00:54.253Z",
       "status": "manual_required",
       "originalPrice": "$17.99",
       "url": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857"
+    },
+    {
+      "id": "gp_3869",
+      "title": "Strange Antiquities (Epic Games) Giveaway",
+      "platform": "epic",
+      "claimedAt": "2026-12-04T03:00:54.263Z",
+      "status": "manual_required",
+      "originalPrice": "$17.99",
+      "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway"
     }
   ],
-  "lastCheckTime": "2026-12-03T16:23:55.708Z"
+  "lastCheckTime": "2026-12-04T03:00:54.265Z"
 }
