@@ -58,7 +58,7 @@
       "id": "gp_3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-19T07:40:20.883Z",
+      "claimedAt": "2026-12-19T18:10:30.005Z",
       "status": "failed",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -769,7 +769,7 @@
       "id": "gp_3877",
       "title": "PInlody Midnight Gold (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-19T07:40:20.766Z",
+      "claimedAt": "2026-12-19T18:10:29.913Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"
@@ -778,7 +778,7 @@
       "id": "gp_3876",
       "title": "Wondering Heart (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-19T07:40:20.882Z",
+      "claimedAt": "2026-12-19T18:10:29.914Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"
@@ -814,7 +814,7 @@
       "id": "gp_3886",
       "title": "Bunnyhop (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-19T07:40:20.645Z",
+      "claimedAt": "2026-12-19T18:10:29.912Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"
@@ -823,7 +823,7 @@
       "id": "gp_3887",
       "title": "Courier of the Dead (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-19T07:40:20.528Z",
+      "claimedAt": "2026-12-19T18:10:29.912Z",
       "status": "manual_required",
       "originalPrice": "$6.99",
       "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
@@ -841,7 +841,7 @@
       "id": "gp_3889",
       "title": "The Dark Meadow (Mobile) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-19T07:40:20.406Z",
+      "claimedAt": "2026-12-19T18:10:29.911Z",
       "status": "manual_required",
       "originalPrice": "$5.99",
       "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway"
@@ -868,7 +868,7 @@
       "id": "gp_3896",
       "title": "Vampire Party (Steam) Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-19T07:40:20.054Z",
+      "claimedAt": "2026-12-19T18:10:29.902Z",
       "status": "failed",
       "originalPrice": "$1.99",
       "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway"
@@ -890,7 +890,25 @@
       "status": "failed",
       "originalPrice": "$24.99",
       "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway"
+    },
+    {
+      "id": "epic_72467132b3e742c79481a79eaf6c9acc",
+      "title": "1000xRESIST",
+      "platform": "epic",
+      "claimedAt": "2026-12-19T18:10:29.890Z",
+      "status": "manual_required",
+      "originalPrice": "0",
+      "url": "https://store.epicgames.com/p/1000xresist-fd0537"
+    },
+    {
+      "id": "gp_3899",
+      "title": "1000xRESIST (Epic Games) Giveaway",
+      "platform": "epic",
+      "claimedAt": "2026-12-19T18:10:29.901Z",
+      "status": "manual_required",
+      "originalPrice": "$19.99",
+      "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway"
     }
   ],
-  "lastCheckTime": "2026-12-19T07:40:20.883Z"
+  "lastCheckTime": "2026-12-19T18:10:30.005Z"
 }
