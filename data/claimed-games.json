@@ -58,7 +58,7 @@
       "id": "gp_3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-20T07:50:09.066Z",
+      "claimedAt": "2026-12-20T18:12:12.019Z",
       "status": "failed",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -769,7 +769,7 @@
       "id": "gp_3877",
       "title": "PInlody Midnight Gold (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-20T07:50:09.064Z",
+      "claimedAt": "2026-12-20T18:12:11.902Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"
@@ -778,7 +778,7 @@
       "id": "gp_3876",
       "title": "Wondering Heart (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-20T07:50:09.065Z",
+      "claimedAt": "2026-12-20T18:12:12.017Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"
@@ -814,7 +814,7 @@
       "id": "gp_3886",
       "title": "Bunnyhop (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-20T07:50:09.063Z",
+      "claimedAt": "2026-12-20T18:12:11.901Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"
@@ -823,7 +823,7 @@
       "id": "gp_3887",
       "title": "Courier of the Dead (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-20T07:50:09.062Z",
+      "claimedAt": "2026-12-20T18:12:11.834Z",
       "status": "manual_required",
       "originalPrice": "$6.99",
       "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
@@ -841,7 +841,7 @@
       "id": "gp_3889",
       "title": "The Dark Meadow (Mobile) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-20T07:50:09.061Z",
+      "claimedAt": "2026-12-20T18:12:11.713Z",
       "status": "manual_required",
       "originalPrice": "$5.99",
       "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway"
@@ -908,7 +908,25 @@
       "status": "manual_required",
       "originalPrice": "$19.99",
       "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway"
+    },
+    {
+      "id": "epic_81a75596086e4f83892d91474be74590",
+      "title": "Graveyard Keeper",
+      "platform": "epic",
+      "claimedAt": "2026-12-20T18:12:11.511Z",
+      "status": "manual_required",
+      "originalPrice": "0",
+      "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116"
+    },
+    {
+      "id": "gp_3901",
+      "title": "Graveyard Keeper (Epic Games) Giveaway",
+      "platform": "epic",
+      "claimedAt": "2026-12-20T18:12:11.605Z",
+      "status": "manual_required",
+      "originalPrice": "$19.99",
+      "url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway"
     }
   ],
-  "lastCheckTime": "2026-12-20T07:50:09.066Z"
+  "lastCheckTime": "2026-12-20T18:12:12.019Z"
 }
