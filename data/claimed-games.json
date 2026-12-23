@@ -58,7 +58,7 @@
       "id": "gp_3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-23T08:36:05.936Z",
+      "claimedAt": "2026-12-23T19:51:17.822Z",
       "status": "failed",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -769,7 +769,7 @@
       "id": "gp_3877",
       "title": "PInlody Midnight Gold (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-23T08:36:05.934Z",
+      "claimedAt": "2026-12-23T19:51:17.704Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"
@@ -778,7 +778,7 @@
       "id": "gp_3876",
       "title": "Wondering Heart (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-23T08:36:05.935Z",
+      "claimedAt": "2026-12-23T19:51:17.820Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"
@@ -814,7 +814,7 @@
       "id": "gp_3886",
       "title": "Bunnyhop (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-23T08:36:05.933Z",
+      "claimedAt": "2026-12-23T19:51:17.592Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"
@@ -823,7 +823,7 @@
       "id": "gp_3887",
       "title": "Courier of the Dead (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-23T08:36:05.932Z",
+      "claimedAt": "2026-12-23T19:51:17.472Z",
       "status": "manual_required",
       "originalPrice": "$6.99",
       "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
@@ -841,7 +841,7 @@
       "id": "gp_3889",
       "title": "The Dark Meadow (Mobile) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-23T08:36:05.931Z",
+      "claimedAt": "2026-12-23T19:51:17.354Z",
       "status": "manual_required",
       "originalPrice": "$5.99",
       "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway"
@@ -962,7 +962,25 @@
       "status": "manual_required",
       "originalPrice": "$14.99",
       "url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway"
+    },
+    {
+      "id": "epic_86cc1add6fcb4338a3507126ecb8c12b",
+      "title": "Fortune Seller",
+      "platform": "epic",
+      "claimedAt": "2026-12-23T19:51:17.147Z",
+      "status": "manual_required",
+      "originalPrice": "0",
+      "url": "https://store.epicgames.com/p/fortune-seller-218103"
+    },
+    {
+      "id": "gp_3907",
+      "title": "Fortune Seller (Epic Games) Giveaway",
+      "platform": "epic",
+      "claimedAt": "2026-12-23T19:51:17.245Z",
+      "status": "manual_required",
+      "originalPrice": "$6.99",
+      "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway"
     }
   ],
-  "lastCheckTime": "2026-12-23T08:36:05.936Z"
+  "lastCheckTime": "2026-12-23T19:51:17.822Z"
 }
