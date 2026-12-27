@@ -58,7 +58,7 @@
       "id": "gp_3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-27T08:33:11.801Z",
+      "claimedAt": "2026-12-27T18:45:14.740Z",
       "status": "failed",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -67,7 +67,7 @@
       "id": "gp_3555",
       "title": "Together After Dark (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-27T08:33:11.612Z",
+      "claimedAt": "2026-12-27T18:45:14.735Z",
       "status": "manual_required",
       "originalPrice": "$2.99",
       "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway"
@@ -769,7 +769,7 @@
       "id": "gp_3877",
       "title": "PInlody Midnight Gold (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-27T08:33:11.771Z",
+      "claimedAt": "2026-12-27T18:45:14.739Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"
@@ -778,7 +778,7 @@
       "id": "gp_3876",
       "title": "Wondering Heart (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-27T08:33:11.800Z",
+      "claimedAt": "2026-12-27T18:45:14.739Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"
@@ -814,7 +814,7 @@
       "id": "gp_3886",
       "title": "Bunnyhop (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-27T08:33:11.742Z",
+      "claimedAt": "2026-12-27T18:45:14.738Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"
@@ -823,7 +823,7 @@
       "id": "gp_3887",
       "title": "Courier of the Dead (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-27T08:33:11.741Z",
+      "claimedAt": "2026-12-27T18:45:14.737Z",
       "status": "manual_required",
       "originalPrice": "$6.99",
       "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
@@ -994,7 +994,7 @@
       "id": "gp_3909",
       "title": "Calico (Mobile) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-27T08:33:11.704Z",
+      "claimedAt": "2026-12-27T18:45:14.737Z",
       "status": "manual_required",
       "originalPrice": "$11.99",
       "url": "https://www.gamerpower.com/open/calico-mobile-giveaway"
@@ -1030,7 +1030,7 @@
       "id": "gp_3915",
       "title": "The Seven Enchantments (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-27T08:33:11.633Z",
+      "claimedAt": "2026-12-27T18:45:14.736Z",
       "status": "manual_required",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway"
@@ -1052,7 +1052,25 @@
       "status": "manual_required",
       "originalPrice": "$27.99",
       "url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway"
+    },
+    {
+      "id": "epic_c44e9c5a41fd409baca8acb28887ecd8",
+      "title": "Monument Valley 3",
+      "platform": "epic",
+      "claimedAt": "2026-12-27T18:45:14.725Z",
+      "status": "manual_required",
+      "originalPrice": "0",
+      "url": "https://store.epicgames.com/p/monument-valley-3-e8f642"
+    },
+    {
+      "id": "gp_3918",
+      "title": "Monument Valley 3 (Epic Games) Giveaway",
+      "platform": "epic",
+      "claimedAt": "2026-12-27T18:45:14.735Z",
+      "status": "manual_required",
+      "originalPrice": "$14.99",
+      "url": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway"
     }
   ],
-  "lastCheckTime": "2026-12-27T08:33:11.801Z"
+  "lastCheckTime": "2026-12-27T18:45:14.740Z"
 }
