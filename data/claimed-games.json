@@ -58,7 +58,7 @@
       "id": "gp_3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-29T09:20:11.675Z",
+      "claimedAt": "2026-12-29T21:06:32.332Z",
       "status": "failed",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -67,7 +67,7 @@
       "id": "gp_3555",
       "title": "Together After Dark (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-29T09:20:11.669Z",
+      "claimedAt": "2026-12-29T21:06:32.326Z",
       "status": "manual_required",
       "originalPrice": "$2.99",
       "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway"
@@ -769,7 +769,7 @@
       "id": "gp_3877",
       "title": "PInlody Midnight Gold (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-29T09:20:11.673Z",
+      "claimedAt": "2026-12-29T21:06:32.330Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"
@@ -778,7 +778,7 @@
       "id": "gp_3876",
       "title": "Wondering Heart (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-29T09:20:11.674Z",
+      "claimedAt": "2026-12-29T21:06:32.331Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"
@@ -814,7 +814,7 @@
       "id": "gp_3886",
       "title": "Bunnyhop (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-29T09:20:11.672Z",
+      "claimedAt": "2026-12-29T21:06:32.329Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"
@@ -823,7 +823,7 @@
       "id": "gp_3887",
       "title": "Courier of the Dead (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-29T09:20:11.671Z",
+      "claimedAt": "2026-12-29T21:06:32.328Z",
       "status": "manual_required",
       "originalPrice": "$6.99",
       "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
@@ -994,7 +994,7 @@
       "id": "gp_3909",
       "title": "Calico (Mobile) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-29T09:20:11.670Z",
+      "claimedAt": "2026-12-29T21:06:32.328Z",
       "status": "manual_required",
       "originalPrice": "$11.99",
       "url": "https://www.gamerpower.com/open/calico-mobile-giveaway"
@@ -1030,7 +1030,7 @@
       "id": "gp_3915",
       "title": "The Seven Enchantments (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-29T09:20:11.669Z",
+      "claimedAt": "2026-12-29T21:06:32.327Z",
       "status": "manual_required",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway"
@@ -1075,7 +1075,7 @@
       "id": "gp_3919",
       "title": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-29T09:20:11.668Z",
+      "claimedAt": "2026-12-29T21:06:32.325Z",
       "status": "manual_required",
       "originalPrice": "$1.79",
       "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway"
@@ -1097,7 +1097,25 @@
       "status": "manual_required",
       "originalPrice": "$39.99",
       "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store"
+    },
+    {
+      "id": "epic_6530149f2d574e2a923fe059027e1473",
+      "title": "The Survivalists",
+      "platform": "epic",
+      "claimedAt": "2026-12-29T21:06:32.313Z",
+      "status": "manual_required",
+      "originalPrice": "0",
+      "url": "https://store.epicgames.com/p/the-survivalists-a43bfc"
+    },
+    {
+      "id": "gp_3920",
+      "title": "The Survivalists (Epic Games) Giveaway",
+      "platform": "epic",
+      "claimedAt": "2026-12-29T21:06:32.324Z",
+      "status": "manual_required",
+      "originalPrice": "$24.99",
+      "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway"
     }
   ],
-  "lastCheckTime": "2026-12-29T09:20:11.675Z"
+  "lastCheckTime": "2026-12-29T21:06:32.332Z"
 }
