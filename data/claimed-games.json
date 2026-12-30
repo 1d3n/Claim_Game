@@ -58,7 +58,7 @@
       "id": "gp_3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
       "platform": "steam",
-      "claimedAt": "2026-12-30T09:10:25.702Z",
+      "claimedAt": "2026-12-30T20:37:35.793Z",
       "status": "failed",
       "originalPrice": "$9.99",
       "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -67,7 +67,7 @@
       "id": "gp_3555",
       "title": "Together After Dark (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-30T09:10:25.698Z",
+      "claimedAt": "2026-12-30T20:37:35.789Z",
       "status": "manual_required",
       "originalPrice": "$2.99",
       "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway"
@@ -769,7 +769,7 @@
       "id": "gp_3877",
       "title": "PInlody Midnight Gold (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-30T09:10:25.701Z",
+      "claimedAt": "2026-12-30T20:37:35.792Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"
@@ -778,7 +778,7 @@
       "id": "gp_3876",
       "title": "Wondering Heart (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-30T09:10:25.702Z",
+      "claimedAt": "2026-12-30T20:37:35.792Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"
@@ -814,7 +814,7 @@
       "id": "gp_3886",
       "title": "Bunnyhop (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-30T09:10:25.700Z",
+      "claimedAt": "2026-12-30T20:37:35.791Z",
       "status": "manual_required",
       "originalPrice": "$4.99",
       "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"
@@ -823,7 +823,7 @@
       "id": "gp_3887",
       "title": "Courier of the Dead (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-30T09:10:25.700Z",
+      "claimedAt": "2026-12-30T20:37:35.790Z",
       "status": "manual_required",
       "originalPrice": "$6.99",
       "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
@@ -994,7 +994,7 @@
       "id": "gp_3909",
       "title": "Calico (Mobile) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-30T09:10:25.699Z",
+      "claimedAt": "2026-12-30T20:37:35.790Z",
       "status": "manual_required",
       "originalPrice": "$11.99",
       "url": "https://www.gamerpower.com/open/calico-mobile-giveaway"
@@ -1075,7 +1075,7 @@
       "id": "gp_3919",
       "title": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
       "platform": "epic",
-      "claimedAt": "2026-12-30T09:10:25.698Z",
+      "claimedAt": "2026-12-30T20:37:35.788Z",
       "status": "manual_required",
       "originalPrice": "$1.79",
       "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway"
@@ -1115,7 +1115,25 @@
       "status": "manual_required",
       "originalPrice": "$24.99",
       "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway"
+    },
+    {
+      "id": "epic_59e442a7230d4f5ea04d51c79d4eda1e",
+      "title": "Another Crab's Treasure",
+      "platform": "epic",
+      "claimedAt": "2026-12-30T20:37:35.777Z",
+      "status": "manual_required",
+      "originalPrice": "0",
+      "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46"
+    },
+    {
+      "id": "gp_3922",
+      "title": "Another Crab's Treasure (Epic Games) Giveaway",
+      "platform": "epic",
+      "claimedAt": "2026-12-30T20:37:35.788Z",
+      "status": "manual_required",
+      "originalPrice": "$29.99",
+      "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway"
     }
   ],
-  "lastCheckTime": "2026-12-30T09:10:25.702Z"
+  "lastCheckTime": "2026-12-30T20:37:35.793Z"
 }
